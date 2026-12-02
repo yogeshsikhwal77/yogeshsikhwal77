@@ -215,28 +215,6 @@ An end-to-end language model engineering project featuring a **30.6M-parameter d
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
 
-## My Learning Journey
-
-<div align="center">
-
-`Programming` → `Machine Learning` → `Deep Learning` → `LLMs` → `AI Engineering`
-
-`Full-Stack Development` + `DSA` + `System Design`
-
-**AI + Software + Finance → Intelligent Products**
-
-</div>
-
-### Currently Exploring
-
-- **LLM Engineering** — model architecture, training, alignment and evaluation.
-- **FinTech AI** — intelligent financial systems and AI-powered applications.
-- **Agentic AI** — autonomous workflows and multi-agent systems.
-- **Data Structures & Algorithms** — Striver's A2Z Sheet in C++.
-- **Product Engineering** — building practical, end-to-end software products.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
-
 ## Let's Connect
 
 <div align="center">
