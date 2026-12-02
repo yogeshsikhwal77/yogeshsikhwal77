@@ -1,89 +1,322 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Yogesh Sikhwal, aspiring AI engineer" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NjVhMjMyMi02YmY4LTRiNDktYTkwNi0yZGIwNWY5MjUwNjYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOAIwZR91OQjn6fteXy2eCAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMmUwMTcyNy1jNTJhLTQxYzgtYTQwOC01OWU2ZWJlNTlhYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoAWMpg0rPrLPg89e8hAj65AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzwXF1HG7MRAMJl+VgiQUbep/q4feTh2z1+/NbjAlFPGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNtRJN3V1gXFawmPJ9Pid2MAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIaWDCQ7qoxlcSCVFTyMJ0vfr7zNM81a9oaIJXZqlY94ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEAZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg2NWEyMzIyLTZiZjgtNGI0OS1hOTA2LTJkYjA1ZjkyNTA2Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjgzZWEwM2RhLTk1YTMtNDViMC1iYzM0LTU5ZmEyMGJlMDdjNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDPBcXUcbsxEAwmX5WCJBRt6n+rh95OHbPX781uMCUU8aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg65sGB3XrBv6/hkiLjx+Y0E/vuDRaf4ngwEZjh0ntrFaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCAFm3s9fJFSyus52zOGPp9n8xwFc4n7R+OL9YQrVEcx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHygraXCMmgsJcIYuC2yobGYW7esafP2bks0aV2BcHX6kqyTWbpc5ezrfZHxccQpuzHBFjEGKIACxf0Wuufqi70=</c2pa:manifest></metadata>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="300"
+     viewBox="0 0 1200 300"
+     role="img"
+     aria-label="Yogesh Sikhwal — AI and Software Engineering">
+
   <defs>
+
+    <!-- Futuristic violet background -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0D1117"/>
-      <stop offset="0.5" stop-color="#0a1f2b"/>
-      <stop offset="1" stop-color="#150d24"/>
+      <stop offset="0" stop-color="#190B2B"/>
+      <stop offset="0.5" stop-color="#32133D"/>
+      <stop offset="1" stop-color="#210D30"/>
     </linearGradient>
 
-    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#00FFA3"/>
-      <stop offset="0.33" stop-color="#00C2FF"/>
-      <stop offset="0.66" stop-color="#FF4DC4"/>
-      <stop offset="1" stop-color="#00FFA3"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="600 0" dur="6s" repeatCount="indefinite"/>
+    <!-- Animated intelligence gradient -->
+    <linearGradient id="accent"
+                    gradientUnits="userSpaceOnUse"
+                    x1="0" y1="0"
+                    x2="600" y2="0"
+                    spreadMethod="repeat">
+
+      <stop offset="0" stop-color="#FF79C6"/>
+      <stop offset="0.33" stop-color="#C084FC"/>
+      <stop offset="0.66" stop-color="#FF9A76"/>
+      <stop offset="1" stop-color="#FF79C6"/>
+
+      <animateTransform
+        attributeName="gradientTransform"
+        type="translate"
+        from="0 0"
+        to="600 0"
+        dur="8s"
+        repeatCount="indefinite"/>
+
     </linearGradient>
 
-    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#00FFA3" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#00FFA3" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#00FFA3" stop-opacity="0"/>
-    </linearGradient>
+    <!-- Ambient intelligence glow -->
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
 
-    <filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
-      <feGaussianBlur stdDeviation="7" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <!-- Background grid -->
+    <pattern id="grid"
+             width="45"
+             height="45"
+             patternUnits="userSpaceOnUse">
 
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+      <path d="M45 0H0V45"
+            fill="none"
+            stroke="#C084FC"
+            stroke-opacity="0.07"/>
+
     </pattern>
 
-    <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+    <!-- Soft neon glow -->
+    <filter id="glow"
+            x="-40%" y="-50%"
+            width="180%" height="200%">
 
-    <g id="net">
-      <g stroke="#00C2FF" stroke-opacity="0.38" stroke-width="1.4" fill="none" stroke-dasharray="6 8">
-        <animate attributeName="stroke-dashoffset" from="0" to="-28" dur="2s" repeatCount="indefinite"/>
-        <path d="M70 70L160 150M160 150L90 240M70 70L250 80M160 150L250 80M160 150L270 230M90 240L270 230M250 80L350 160M270 230L350 160M160 150L350 160M40 160L160 150M40 160L70 70M40 160L90 240"/>
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+
+    </filter>
+
+    <clipPath id="clip">
+      <rect width="1200" height="300" rx="18"/>
+    </clipPath>
+
+    <!-- Abstract AGI intelligence core -->
+    <g id="intelligence-core">
+
+      <circle cx="0" cy="0" r="148" fill="url(#orb)"/>
+
+      <!-- Outer rotating orbital rings -->
+      <g fill="none"
+         stroke="url(#accent)"
+         stroke-width="1"
+         stroke-opacity="0.5">
+
+        <circle cx="0" cy="0" r="130"
+                stroke-dasharray="18 12"/>
+
+        <circle cx="0" cy="0" r="108"
+                stroke-dasharray="3 8"/>
+
+        <circle cx="0" cy="0" r="80"
+                stroke-dasharray="22 14"/>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0"
+          to="360"
+          dur="35s"
+          repeatCount="indefinite"/>
+
       </g>
-      <g fill="#00FFA3">
-        <circle cx="70" cy="70" r="4"><animate attributeName="r" values="4;7;4" dur="2.6s" begin="0s" repeatCount="indefinite"/></circle>
-        <circle cx="160" cy="150" r="5"><animate attributeName="r" values="5;8;5" dur="2.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-        <circle cx="90" cy="240" r="4"><animate attributeName="r" values="4;7;4" dur="2.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-        <circle cx="250" cy="80" r="4"><animate attributeName="r" values="4;7;4" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
-        <circle cx="270" cy="230" r="5"><animate attributeName="r" values="5;8;5" dur="2.6s" begin="1.6s" repeatCount="indefinite"/></circle>
-        <circle cx="350" cy="160" r="4"><animate attributeName="r" values="4;7;4" dur="2.6s" begin="2s" repeatCount="indefinite"/></circle>
-        <circle cx="40" cy="160" r="3"><animate attributeName="r" values="3;6;3" dur="2.6s" begin="2.3s" repeatCount="indefinite"/></circle>
+
+      <!-- Neural pathways -->
+      <g stroke="#C084FC"
+         stroke-width="1.2"
+         stroke-opacity="0.4"
+         fill="none">
+
+        <path d="
+          M0 -55 L28 -104
+          M28 -48 L76 -76
+          M48 -28 L104 -28
+          M55 0 L104 28
+          M48 28 L76 76
+          M28 48 L28 104
+          M0 55 L-28 104
+          M-28 48 L-76 76
+          M-48 28 L-104 28
+          M-55 0 L-104 -28
+          M-48 -28 L-76 -76
+          M-28 -48 L-28 -104
+        "/>
+
+        <circle cx="0" cy="0" r="55"/>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="360"
+          to="0"
+          dur="45s"
+          repeatCount="indefinite"/>
+
       </g>
-      <g fill="#FF4DC4" opacity="0.9">
-        <circle cx="160" cy="150" r="2"/>
-        <circle cx="270" cy="230" r="2"/>
+
+      <!-- Neural nodes -->
+      <g fill="#FF79C6" filter="url(#glow)">
+
+        <circle cx="28" cy="-104" r="3.5"/>
+        <circle cx="76" cy="-76" r="3"/>
+        <circle cx="104" cy="-28" r="3.5"/>
+        <circle cx="104" cy="28" r="3"/>
+        <circle cx="76" cy="76" r="3.5"/>
+        <circle cx="28" cy="104" r="3"/>
+        <circle cx="-28" cy="104" r="3.5"/>
+        <circle cx="-76" cy="76" r="3"/>
+        <circle cx="-104" cy="28" r="3.5"/>
+        <circle cx="-104" cy="-28" r="3"/>
+        <circle cx="-76" cy="-76" r="3.5"/>
+        <circle cx="-28" cy="-104" r="3"/>
+
+        <animate attributeName="opacity"
+                 values="0.4;1;0.4"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="360"
+          to="0"
+          dur="45s"
+          repeatCount="indefinite"/>
+
       </g>
+
+      <!-- Central geometric intelligence structure -->
+      <g fill="#C084FC"
+         fill-opacity="0.08"
+         stroke="url(#accent)"
+         stroke-width="1.5">
+
+        <path d="
+          M0 -45
+          L39 -22
+          L39 22
+          L0 45
+          L-39 22
+          L-39 -22 Z
+        "/>
+
+        <path d="
+          M0 -45 L0 45
+          M-39 -22 L39 22
+          M39 -22 L-39 22
+        " fill="none" stroke-opacity="0.6"/>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0"
+          to="360"
+          dur="20s"
+          repeatCount="indefinite"/>
+
+      </g>
+
+      <!-- Pulsating energy -->
+      <circle cx="0" cy="0" r="21"
+              fill="#F472B6"
+              fill-opacity="0.25">
+
+        <animate attributeName="r"
+                 values="18;29;18"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle cx="0" cy="0" r="8"
+              fill="#FF79C6"
+              filter="url(#glow)">
+
+        <animate attributeName="opacity"
+                 values="0.7;1;0.7"
+                 dur="2s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
     </g>
+
   </defs>
 
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <!-- Main background -->
+  <rect width="1200"
+        height="300"
+        rx="18"
+        fill="url(#bg)"/>
 
   <g clip-path="url(#clip)">
-    <rect x="0" y="-80" width="1200" height="80" fill="url(#scan)">
-      <animate attributeName="y" from="-80" to="320" dur="5s" repeatCount="indefinite"/>
-    </rect>
+
+    <rect width="1200"
+          height="300"
+          fill="url(#grid)"/>
+
+    <!-- Left intelligence core -->
+    <use href="#intelligence-core"
+         xlink:href="#intelligence-core"
+         transform="translate(170 150)"/>
+
+    <!-- Right intelligence core -->
+    <use href="#intelligence-core"
+         xlink:href="#intelligence-core"
+         transform="translate(1030 150) scale(-1 1)"/>
+
+    <!-- Subtle data stream -->
+    <path d="M310 150H890"
+          fill="none"
+          stroke="#C084FC"
+          stroke-opacity="0.12"
+          stroke-dasharray="3 9">
+
+      <animate attributeName="stroke-dashoffset"
+               from="0"
+               to="-48"
+               dur="4s"
+               repeatCount="indefinite"/>
+
+    </path>
+
+    <!-- Floating mathematical symbols -->
+    <g font-family="monospace"
+       font-size="21"
+       fill="#C084FC"
+       opacity="0.2">
+
+      <text x="325" y="48">λ</text>
+      <text x="865" y="48">∇</text>
+      <text x="340" y="268">{ }</text>
+      <text x="840" y="268">&lt;/&gt;</text>
+
+    </g>
+
   </g>
 
-  <use xlink:href="#net" href="#net"/>
-  <use xlink:href="#net" href="#net" transform="translate(1200 0) scale(-1 1)"/>
+  <!-- Education -->
+  <text x="600" y="76"
+        text-anchor="middle"
+        font-family="'Fira Code',Consolas,monospace"
+        font-size="16"
+        letter-spacing="7"
+        fill="#E9A8EF">IIT JODHPUR</text>
 
-  <g font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="30" fill="#ffffff" fill-opacity="0.16">
-    <text x="425" y="75">{ }<animate attributeName="y" values="75;65;75" dur="5s" repeatCount="indefinite"/></text>
-    <text x="745" y="70">&lt;/&gt;<animate attributeName="y" values="70;80;70" dur="6s" repeatCount="indefinite"/></text>
-    <text x="480" y="290">λ<animate attributeName="y" values="290;280;290" dur="4.5s" repeatCount="indefinite"/></text>
-    <text x="705" y="292">∑<animate attributeName="y" values="292;282;292" dur="5.5s" repeatCount="indefinite"/></text>
-    <text x="835" y="45">∇<animate attributeName="y" values="45;55;45" dur="4s" repeatCount="indefinite"/></text>
-    <text x="345" y="45">01<animate attributeName="y" values="45;55;45" dur="6.5s" repeatCount="indefinite"/></text>
-  </g>
+  <!-- Name -->
+  <text x="600" y="157"
+        text-anchor="middle"
+        font-family="'Segoe UI',Arial,sans-serif"
+        font-size="61"
+        font-weight="800"
+        letter-spacing="3"
+        fill="url(#accent)"
+        filter="url(#glow)">YOGESH SIKHWAL</text>
 
-  <text x="600" y="108" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="18" fill="#00C2FF" fill-opacity="0.85">&lt; hello, world /&gt;</text>
+  <!-- Professional identity -->
+  <text x="600" y="207"
+        text-anchor="middle"
+        font-family="'Segoe UI',Arial,sans-serif"
+        font-size="20"
+        letter-spacing="5"
+        fill="#D8B4FE">AI &amp; SOFTWARE ENGINEERING</text>
 
-  <text x="600" y="172" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="7" fill="url(#flow)" filter="url(#glow)">YOGESH SIKHWAL</text>
+  <!-- Minimal accent -->
+  <rect x="500" y="238"
+        width="200" height="2"
+        rx="1"
+        fill="url(#accent)"/>
 
-  <text x="600" y="215" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" letter-spacing="9" fill="#c9d1d9">AI ENGINEER IN THE MAKING</text>
+  <!-- Border -->
+  <rect x="1" y="1"
+        width="1198" height="298"
+        rx="18"
+        fill="none"
+        stroke="url(#accent)"
+        stroke-width="1.5"
+        stroke-opacity="0.6"/>
 
-  <circle cx="470" cy="256" r="5" fill="#00FFA3">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
-    <animate attributeName="r" values="5;8;5" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="488" y="262" font-family="'Fira Code','JetBrains Mono',Consolas,Menlo,monospace" font-size="16" fill="#8b949e" textLength="250" lengthAdjust="spacing">open to AI/ML internships</text>
-
-  <rect x="1.5" y="1.5" width="1197" height="317" rx="17" fill="none" stroke="url(#flow)" stroke-width="2" stroke-opacity="0.75"/>
 </svg>
